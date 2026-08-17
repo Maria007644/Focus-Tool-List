@@ -5,31 +5,31 @@ const stages = [
     at: 0,
     nameEn: "New seed",
     nameRu: "Новое семечко",
-    asset: "/Assets/plant_potted_succulent_01.png",
+    asset: "./Assets/plant_potted_succulent_01.png",
   },
   {
     at: 3,
     nameEn: "Little sprout",
     nameRu: "Маленький росток",
-    asset: "/Assets/plant_potted_pothos_01.png",
+    asset: "./Assets/plant_potted_pothos_01.png",
   },
   {
     at: 8,
     nameEn: "Growing plant",
     nameRu: "Растущее растение",
-    asset: "/Assets/plant_potted_fern_01.png",
+    asset: "./Assets/plant_potted_fern_01.png",
   },
   {
     at: 15,
     nameEn: "Thriving plant",
     nameRu: "Пышное растение",
-    asset: "/Assets/plant_potted_monstera_01.png",
+    asset: "./Assets/plant_potted_monstera_01.png",
   },
   {
     at: 25,
     nameEn: "Focus garden",
     nameRu: "Сад фокуса",
-    asset: "/Assets/plant_potted_tall_leafy_01.png",
+    asset: "./Assets/plant_potted_tall_leafy_01.png",
   },
 ];
 export default function PlantGrowth({ tasks, sessions, lang, theme }) {
@@ -56,11 +56,11 @@ export default function PlantGrowth({ tasks, sessions, lang, theme }) {
     : ["First leaf", "Golden branch", "Colorful crown", "Autumn glow", "Maple garden"];
   const themedStages = winter ? winterStages : spring ? springStages : autumn ? autumnStages : null;
   const themedAsset = winter
-    ? "/Assets/winter_focus_crystal_01.png"
+    ? "./Assets/winter_focus_crystal_01.png"
     : spring
-      ? "/Assets/spring_focus_tree_01.png"
+      ? "./Assets/spring_focus_tree_01.png"
       : autumn
-        ? "/Assets/autumn_focus_tree_01.png"
+        ? "./Assets/autumn_focus_tree_01.png"
         : stage.asset;
   return (
     <section className="card plant-growth">

@@ -51,7 +51,7 @@ export default function HabitTracker({ habits, daily, toggle, add, edit, lang })
           <small>{ru ? "МЯГКИЙ РИТМ" : "GENTLE RHYTHM"}</small>
           <h3>{ru ? "Трекер привычек" : "Habit Tracker"}</h3>
         </div>
-        <img src="/Assets/plant_potted_succulent_01.png" alt="" />
+        <img src="./Assets/plant_potted_succulent_01.png" alt="" />
       </div>
       <div className="habit-week">
         <span />

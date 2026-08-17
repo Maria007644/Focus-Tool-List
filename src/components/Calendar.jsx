@@ -73,7 +73,7 @@ export default function Calendar({
         {ru ? "Вернуться к сегодня" : "Back to today"}
       </button>
       <img
-        src="/Assets/scene_calendar_plants_01.png"
+        src="./Assets/scene_calendar_plants_01.png"
         alt=""
         className="calendar-plants"
       />

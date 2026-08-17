@@ -21,10 +21,10 @@ export default function Timer({
   const pct = 100 - ((remaining / t.durationSeconds) * 100 || 0);
   const char =
     t.mode !== "focus"
-      ? "/Assets/character_girl_break_01.png"
+      ? "./Assets/character_girl_break_01.png"
       : t.isRunning
-        ? "/Assets/character_girl_focus_01.png"
-        : "/Assets/character_girl_laptop_01.png";
+        ? "./Assets/character_girl_focus_01.png"
+        : "./Assets/character_girl_laptop_01.png";
   return (
     <section className="card timer">
       <div className="card-head">

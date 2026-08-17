@@ -50,7 +50,7 @@ export default function Daily({ done, minutes, sessions, points, lang }) {
             <strong>{sessions}</strong>
           </div>
         </div>
-        <img src="/Assets/decor_leaf_branch_right_01.png" alt="" />
+        <img src="./Assets/decor_leaf_branch_right_01.png" alt="" />
       </section>
       <section className="card level">
         <div>
@@ -64,7 +64,7 @@ export default function Daily({ done, minutes, sessions, points, lang }) {
         <div className="level-track">
           <i style={{ width: `${progress}%` }} />
         </div>
-        <img src="/Assets/plant_potted_succulent_01.png" alt="" />
+        <img src="./Assets/plant_potted_succulent_01.png" alt="" />
       </section>
     </>
   );

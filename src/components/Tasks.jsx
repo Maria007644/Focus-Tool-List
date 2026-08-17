@@ -249,7 +249,7 @@ export default function Tasks({
         ))}
         {!shown.length && (
           <div className="empty">
-            <img src="/Assets/plant_potted_succulent_01.png" alt="" />
+            <img src="./Assets/plant_potted_succulent_01.png" alt="" />
             <h3>Nothing here yet.</h3>
             <p>Add one small task to get started.</p>
           </div>

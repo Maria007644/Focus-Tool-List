@@ -489,32 +489,32 @@ export default function App() {
     >
       <img
         className="edge edge-left"
-        src="/Assets/decor_large_leaves_left_01.png"
+        src="./Assets/decor_large_leaves_left_01.png"
         alt=""
       />
       <img
         className="edge winter-branch winter-branch-left"
-        src="/Assets/decor_winter_branch_01.png"
+        src="./Assets/decor_winter_branch_01.png"
         alt=""
       />
       <img
         className="edge winter-branch winter-branch-right"
-        src="/Assets/decor_winter_branch_01.png"
+        src="./Assets/decor_winter_branch_01.png"
         alt=""
       />
       <img
         className="edge flower-left"
-        src="/Assets/decor_daisy_cluster_01.png"
+        src="./Assets/decor_daisy_cluster_01.png"
         alt=""
       />
       <img
         className="edge flower-right"
-        src="/Assets/decor_summer_flowers_01.png"
+        src="./Assets/decor_summer_flowers_01.png"
         alt=""
       />
       <img
         className="edge vine-right"
-        src="/Assets/plant_hanging_vine_01.png"
+        src="./Assets/plant_hanging_vine_01.png"
         alt=""
       />
       <header className="card header">
@@ -607,7 +607,7 @@ export default function App() {
             }}
           />
           <section className="card hello">
-            <img src="/Assets/character_girl_success_01.png" alt="" />
+            <img src="./Assets/character_girl_success_01.png" alt="" />
             <div>
               <h3>
                 {ru ? "Привет" : "Hi"},{" "}
@@ -718,7 +718,7 @@ export default function App() {
       {toast && (
         <div className={`toast ${toast.celebrate ? "celebrate" : ""}`}>
           {toast.celebrate && (
-            <img src="/Assets/achievement_trophy_01.png" alt="" />
+            <img src="./Assets/achievement_trophy_01.png" alt="" />
           )}
           <div>
             <strong>

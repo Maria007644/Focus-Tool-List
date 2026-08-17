@@ -19,7 +19,7 @@ export default function QuickNotes({ notes, add, update, remove, lang }) {
             {ru ? "Быстрые заметки" : "Quick Notes"}
           </h3>
         </div>
-        <img src="/Assets/decor_leaf_sprig_01.png" alt="" />
+        <img src="./Assets/decor_leaf_sprig_01.png" alt="" />
       </div>
       <div className="quick-add">
         <input
